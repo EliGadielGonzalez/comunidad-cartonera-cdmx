@@ -1,0 +1,147 @@
+{
+  "name": "PeyOrder",
+  "type": "object",
+  "properties": {
+    "buyer": {
+      "type": "string"
+    },
+    "seller": {
+      "type": "string"
+    },
+    "reference": {
+      "type": "string"
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "piece",
+        "membership",
+        "promotion",
+        "support"
+      ],
+      "enumColors": [
+        "blue",
+        "purple",
+        "pink",
+        "green"
+      ]
+    },
+    "target": {
+      "type": "string"
+    },
+    "code": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    },
+    "recipient": {
+      "type": "string"
+    },
+    "contact": {
+      "type": "string"
+    },
+    "priceCents": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "currency": {
+      "type": "string",
+      "enum": [
+        "MXN"
+      ],
+      "enumColors": [
+        "green"
+      ]
+    },
+    "state": {
+      "type": "string",
+      "enum": [
+        "preparing",
+        "pending",
+        "paid",
+        "expired",
+        "failed",
+        "review"
+      ],
+      "enumColors": [
+        "gray",
+        "yellow",
+        "green",
+        "gray",
+        "red",
+        "red"
+      ]
+    },
+    "qrId": {
+      "type": "string"
+    },
+    "channel": {
+      "type": "string",
+      "enum": [
+        "qr",
+        "push"
+      ],
+      "enumColors": [
+        "blue",
+        "purple"
+      ],
+      "default": "qr"
+    },
+    "pushId": {
+      "type": "string"
+    },
+    "expiresAt": {
+      "type": "number"
+    },
+    "transactionId": {
+      "type": "string"
+    },
+    "paidAt": {
+      "type": "number"
+    },
+    "until": {
+      "type": "number"
+    },
+    "deliveredAt": {
+      "type": "number"
+    },
+    "additionalPayment": {
+      "type": "boolean"
+    },
+    "lastCheck": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "buyer",
+    "seller",
+    "reference",
+    "kind",
+    "target",
+    "label",
+    "priceCents",
+    "currency",
+    "state"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.buyer": "{{user.id}}"
+        },
+        {
+          "data.seller": "{{user.id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": false,
+    "update": false,
+    "delete": false
+  }
+}

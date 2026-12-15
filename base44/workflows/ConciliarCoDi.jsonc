@@ -1,0 +1,75 @@
+{
+  "name": "Conciliar cobros CoDi de Pey",
+  "description": "Verifica con Pey el QR, libera reservas vencidas y registra el pago aunque se cierre la p\u00e1gina.",
+  "trigger": {
+    "config": {
+      "trigger_type": "entity",
+      "entity_name": "PeyOrder",
+      "events": [
+        "create"
+      ]
+    },
+    "condition": "${ .trigger.data.state == \"preparing\" }"
+  },
+  "definition": {
+    "document": {
+      "dsl": "1.0.0",
+      "name": "conciliar_codi",
+      "version": "1.0",
+      "namespace": "base44"
+    },
+    "do": [
+      {
+        "esperar": {
+          "wait": "PT3M",
+          "then": "consultar",
+          "x-base44": {
+            "title": "Dar tiempo al pago bancario"
+          }
+        }
+      },
+      {
+        "consultar": {
+          "call": "invoke_server_route",
+          "with": {
+            "path": "/api/conciliar-codi",
+            "method": "POST",
+            "body": {
+              "id": "${ .trigger.entity_id }"
+            }
+          },
+          "then": "vencimiento",
+          "x-base44": {
+            "title": "Consultar el abono en Pey"
+          }
+        }
+      },
+      {
+        "vencimiento": {
+          "wait": "PT11M",
+          "then": "conciliar",
+          "x-base44": {
+            "title": "Esperar el vencimiento"
+          }
+        }
+      },
+      {
+        "conciliar": {
+          "call": "invoke_server_route",
+          "with": {
+            "path": "/api/conciliar-codi",
+            "method": "POST",
+            "body": {
+              "id": "${ .trigger.entity_id }",
+              "final": true
+            }
+          },
+          "then": "end",
+          "x-base44": {
+            "title": "Confirmar o liberar la reserva"
+          }
+        }
+      }
+    ]
+  }
+}
