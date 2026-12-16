@@ -36,8 +36,8 @@ En `docs/presentacion/` hay cuatro versiones listas para presentar:
 
 - `cartonera-impacto-55s.mp4` — versión principal/emocional, 55 s.
 - `cartonera-tecnica-48s.mp4` — versión técnica para jurado, 48.5 s.
-- `cartonera-pitch-27s.mp4` — pitch rápido horizontal, 27.4 s.
-- `cartonera-vertical-27s.mp4` — versión vertical para celular/redes, 27.4 s.
+- `cartonera-pitch-27s.mp4` — pitch rápido horizontal, 27.5 s.
+- `cartonera-vertical-27s.mp4` — versión vertical para celular/redes, 27.5 s.
 
 Usan imágenes de ambiente, voz y música generadas con IA, combinadas con capturas reales del producto. Ninguna versión afirma que el pago fue acreditado: la evidencia verificada es la generación real del Mensaje de Cobro CoDi, la conciliación automática, el vencimiento y la liberación de la reserva.
 
