@@ -1,0 +1,4 @@
+f28b4f0341be54f5f7174f7104aa9ad66435489a0f71040a229331dea04c6b3e  docs/presentacion/cartonera-impacto-55s.mp4
+70327fd197eaddd92c2b3df940d007d3dc521aeeac01d80f3045b0fbd48f431f  docs/presentacion/cartonera-pitch-27s.mp4
+3daecea52bd26556f4445d996b68fdf15b0723f712beb7651c892588cc1889e7  docs/presentacion/cartonera-tecnica-48s.mp4
+cc04d1e929f6bd86ab6e675ffb88471f9070e5ad94c126185823aef70c8c5cb3  docs/presentacion/cartonera-vertical-27s.mp4
