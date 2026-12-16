@@ -54,7 +54,9 @@ Archivos de evidencia:
 
 ## Video oficial recomendado
 
-`docs/presentacion/cartonera-pago-confirmado-60s.mp4` — 59.5 s, 1920×1080.
+`docs/presentacion/cartonera-pago-confirmado-60s.mp4` — **actualizado: ahora contiene la demo de 3 minutos** (1920×1080, 2:59) con recorrido por la web, explicación del diseño 3D, documentación técnica y una donación real de $10 MXN por CoDi confirmada por Pey. Es el mismo archivo que `docs/presentacion/codi-demo-3min-documentacion.mp4`; se conservó el nombre original para no cambiar la URL ya enviada al portal. La versión anterior de 59.5 s sigue disponible en el historial de git (commit `90bacb2`).
+
+Documentación técnica con diagramas (arquitectura, secuencia del pago y estados del pedido): `docs/documentacion/arquitectura-codi.md`.
 
 Es la versión más completa y actual: usa narración, música, imágenes y clip de ambiente generados con herramientas de Base44, combinados con capturas reales del producto y del pago confirmado. El audio fue normalizado aproximadamente a −16.7 LUFS integrados y pico −1.4 dBTP.
 
