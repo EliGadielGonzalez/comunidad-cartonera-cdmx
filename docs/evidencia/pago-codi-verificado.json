@@ -1,0 +1,22 @@
+{
+  "verificadoEnUtc": "2026-12-16T03:23:00Z",
+  "resultado": "exactly_one_paid_codi_transaction",
+  "transactionId": "01M9YCGJYW7BCAYBBB9GWY0PCE",
+  "status": "PAID",
+  "amount": 0.10,
+  "base": 0.10,
+  "currency": "MXN",
+  "paymentMethod": "CODI",
+  "payableType": "API_CODI_QR",
+  "payableId": "35ab371669",
+  "reference": "1ceac5a6-5582-4d01-9b9f-d7badf135917",
+  "trackingKey": "6357030216",
+  "dateCreatedEpoch": 1797389831,
+  "datePaidEpoch": 1797389831,
+  "datePaidUtc": "2026-12-16T02:57:11Z",
+  "orderId": "6b21fdebfe22c646d25ceef2",
+  "orderState": "paid",
+  "additionalPayment": false,
+  "scanNextToken": false,
+  "note": "La API key de Pey reportó exactamente una transacción PAID; también existen dos solicitudes push PENDING no cobradas."
+}
